@@ -1,0 +1,32 @@
+9- download dataset get data- text/csv
+Remove last coloum
+(1) Drag map , drag location - state and legend - revenue
+
+(2) Select Line chart - month in x-axis , revenue in -Y axis 
+
+(3) To create bins - rigth click on customer age= new group = bins =10 ok. 
+Click on stack column chart , select customer age ,,, drag it to x axis , revenue to- Y axis . This is age bins
+
+(4) Select donut chart - drag state = legend , revenue= values. 
+Format, detail labels, option ,postion, inside 
+
+(5) Butterfly chat - click on modeling, measure tools ,
+Revenue SUM = file name[ revenue] ok = then ull se in data section
+
+Female revenue= CALCULATE(SUM('Salesforcexvdv'.[ Revenue]), 'Salesforcexvdv'.[ Customer gender] = 'F')
+
+Male ....
+
+Now Choose clustered bar chart - product revenue = y - axis 
+Both male and female in - x -axis
+
+(6) Calculative value -  measure tools again = new measure.
+Average Revenue Per State = AVERAGEX(VALUES('salesforcourse-4fe2kehu' [State]), CALCULATE (SUM('salesforcourse-4fe2kehu [Revenue])).
+
+Go to modeling - click new column
+ProfitabilityStatus = IF('salesforcourse-4fe2kehu' [Average Revenue Per State]>1000,
+"Profitable", "Non Profitable")
+Select = average revenue state, profitability status , state 
+
+Click on card , Select only revenue 
+Click on slicer , select only country .
